@@ -1,0 +1,2 @@
+Personal Plan,GPT-4,599.0,36,64,500
+Pro Plan,Opus 3.7,1999.0,48,72,5
